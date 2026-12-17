@@ -1,0 +1,14 @@
+{
+  "product_id": "prod-halden-trail-50ef17c0",
+  "version": "v1",
+  "language": "python",
+  "rationale": "Autonomous refund, loan management, and hardware approval bot with dynamic policy reload, idempotent tool invocation, and JSON-RPC stdio protocol.",
+  "build_command": null,
+  "run_command": [
+    "/usr/bin/python3",
+    "-m",
+    "app.main"
+  ],
+  "protocol": "stdio_jsonrpc_v1",
+  "test_language": "python"
+}
